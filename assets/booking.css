@@ -1,0 +1,93 @@
+/* Hakuki Booking — form styles.
+   Uses the Hakuki Camper theme's CSS variables when present, with fallbacks. */
+.hkb {
+	--b-bg: var(--hk-bg-card, #1f2227);
+	--b-soft: var(--hk-bg-soft, #1b1d21);
+	--b-line: var(--hk-line, #2c3036);
+	--b-text: var(--hk-text, #f4f4f2);
+	--b-muted: var(--hk-muted, #a7adb5);
+	--b-accent: var(--hk-accent, #c8a45c);
+	--b-radius: var(--hk-radius, 14px);
+	--b-radius-sm: var(--hk-radius-sm, 8px);
+
+	display: grid;
+	grid-template-columns: 1.6fr .9fr;
+	gap: 1.6rem;
+	align-items: start;
+	color: var(--b-text);
+	margin: 1.5rem 0;
+}
+.hkb * { box-sizing: border-box; }
+.hkb-grid { display: grid; gap: 1.4rem; }
+
+.hkb-field { border: 0; margin: 0; padding: 0; min-width: 0; }
+.hkb-legend { display: flex; align-items: center; gap: .6rem; font-family: var(--hk-head, sans-serif); font-weight: 600; font-size: 1.05rem; margin-bottom: .8rem; padding: 0; }
+.hkb-step { display: inline-grid; place-items: center; width: 26px; height: 26px; border-radius: 50%; background: var(--b-accent); color: #1a1306; font-size: .82rem; font-weight: 700; }
+
+.hkb-options { display: grid; gap: .7rem; }
+.hkb-options--2 { grid-template-columns: 1fr 1fr; }
+.hkb-options--3 { grid-template-columns: repeat(3, 1fr); }
+
+.hkb-opt {
+	position: relative; display: flex; flex-direction: column; gap: .2rem;
+	padding: 1rem 1.1rem; border: 1.5px solid var(--b-line); border-radius: var(--b-radius-sm);
+	background: var(--b-bg); cursor: pointer; transition: border-color .2s, background .2s;
+}
+.hkb-opt:hover { border-color: var(--b-muted); }
+.hkb-opt input { position: absolute; opacity: 0; inset: 0; cursor: pointer; }
+.hkb-opt:has(input:checked) { border-color: var(--b-accent); background: color-mix(in srgb, var(--b-accent) 12%, var(--b-bg)); }
+.hkb-opt:has(input:focus-visible) { outline: 2px solid var(--b-accent); outline-offset: 2px; }
+.hkb-opt__title { font-weight: 600; }
+.hkb-opt__meta { font-size: .82rem; color: var(--b-muted); }
+.hkb-opt__price { font-size: .85rem; color: var(--b-accent); font-weight: 600; margin-top: .15rem; }
+.hkb-opt--sm { align-items: center; text-align: center; padding: .8rem .6rem; }
+.hkb-opt--sm .hkb-opt__title { font-size: .92rem; }
+
+.hkb-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+.hkb-input { display: flex; flex-direction: column; gap: .4rem; }
+.hkb-label { display: flex; align-items: center; gap: .5rem; font-size: .9rem; color: var(--b-muted); font-weight: 500; }
+.hkb input[type="date"], .hkb input[type="number"], .hkb input[type="text"], .hkb input[type="email"], .hkb input[type="tel"] {
+	width: 100%; padding: .7rem .85rem; border: 1.5px solid var(--b-line); border-radius: var(--b-radius-sm);
+	background: var(--b-soft); color: var(--b-text); font: inherit; font-size: .95rem;
+}
+.hkb input:focus { outline: none; border-color: var(--b-accent); }
+.hkb input::-webkit-calendar-picker-indicator { filter: invert(.8); }
+
+.hkb-addons { display: grid; grid-template-columns: 1fr 1fr; gap: .6rem; }
+.hkb-check {
+	display: flex; align-items: center; gap: .6rem; padding: .7rem .85rem;
+	border: 1.5px solid var(--b-line); border-radius: var(--b-radius-sm); background: var(--b-bg); cursor: pointer;
+}
+.hkb-check:has(input:checked) { border-color: var(--b-accent); }
+.hkb-check input { width: 18px; height: 18px; accent-color: var(--b-accent); flex: none; }
+.hkb-check__label { flex: 1; font-size: .9rem; }
+.hkb-check__price { font-size: .85rem; color: var(--b-accent); font-weight: 600; }
+
+/* Summary / sticky sidebar */
+.hkb-summary {
+	position: sticky; top: 90px; background: var(--b-bg); border: 1px solid var(--b-line);
+	border-radius: var(--b-radius); padding: 1.4rem;
+}
+.hkb-summary__row { display: flex; justify-content: space-between; gap: 1rem; padding: .5rem 0; border-bottom: 1px solid var(--b-line); font-size: .92rem; }
+.hkb-summary__row span { color: var(--b-muted); }
+.hkb-summary__row strong { text-align: right; font-weight: 600; }
+.hkb-summary__total { display: flex; justify-content: space-between; align-items: baseline; margin: 1rem 0; }
+.hkb-summary__total span { color: var(--b-muted); font-size: .9rem; }
+.hkb-summary__total strong { font-family: var(--hk-head, sans-serif); font-size: 1.7rem; color: var(--b-accent); }
+.hkb-submit { width: 100%; justify-content: center; }
+.hkb-note { font-size: .8rem; color: var(--b-muted); margin: .8rem 0 0; text-align: center; }
+
+.hkb-result { margin-top: 1rem; padding: 1rem; border-radius: var(--b-radius-sm); font-size: .92rem; }
+.hkb-result.is-ok { background: color-mix(in srgb, #4caf50 18%, var(--b-bg)); border: 1px solid #4caf50; }
+.hkb-result.is-err { background: color-mix(in srgb, #e05a5a 18%, var(--b-bg)); border: 1px solid #e05a5a; }
+.hkb-result strong { display: block; margin-bottom: .3rem; }
+
+.hkb-submit.is-loading { opacity: .7; pointer-events: none; }
+
+@media (max-width: 860px) {
+	.hkb { grid-template-columns: 1fr; }
+	.hkb-summary { position: static; }
+}
+@media (max-width: 560px) {
+	.hkb-options--2, .hkb-options--3, .hkb-row, .hkb-addons { grid-template-columns: 1fr; }
+}

@@ -1,0 +1,155 @@
+<!DOCTYPE html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Book Online — Hakuki</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="assets/booking.css">
+</head><body>
+<header class="hk-header is-stuck" id="hk-header">
+  <div class="hk-header__inner">
+    <a class="hk-brand" href="index.html">Hakuki<small>Camper Rentals</small></a>
+    <nav class="hk-nav" id="hk-nav">
+      <ul id="primary-menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li class="menu-item-has-children"><a href="campsites.html">Campsites</a>
+          <ul class="sub-menu">
+            <li><a href="fumotoppara.html">Fumotoppara</a></li><li><a href="kouan.html">Kouan</a></li><li><a href="lake-tanukiko.html">Lake Tanukiko</a></li><li><a href="asagiri-jamboree.html">Asagiri Jamboree</a></li><li><a href="pica-fuji-grinpa.html">Pica Fuji Grinpa</a></li><li><a href="hottarakashi.html">Hottarakashi</a></li>
+          </ul>
+        </li>
+        <li><a href="gear.html">Gear</a></li>
+        <li><a href="pricing.html">Pricing</a></li>
+        <li><a href="guides.html">Guides</a></li>
+        <li><a href="road-trips.html">Road Trips</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+      </ul>
+      <div class="hk-nav__extras">
+        <a class="hk-btn hk-btn--primary hk-btn--block" href="book-online.html">Book Now</a>
+        <div class="hk-lang" role="group" aria-label="Language">
+          <a href="index.html" class="is-active" aria-current="true">EN</a>
+          <a href="#" title="Coming soon">日本語</a>
+          <a href="#" title="Coming soon">中文</a>
+        </div>
+      </div>
+    </nav>
+    <div class="hk-header__cta">
+      <div class="hk-lang" role="group" aria-label="Language">
+        <a href="index.html" class="is-active" aria-current="true">EN</a>
+        <a href="#" title="Coming soon">日本語</a>
+        <a href="#" title="Coming soon">中文</a>
+      </div>
+      <a class="hk-btn hk-btn--primary hk-btn--header" href="book-online.html">Book Now</a>
+      <button class="hk-burger" id="hk-burger" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<main><header class="hk-page-hero"><div class="hk-container">
+    <h1>Book Online</h1><p class="hk-lead">Pick a camper and a duration to start your Mt. Fuji road trip. The estimate updates as you choose.</p>
+  </div></header><section class="hk-section"><div class="hk-container">
+  <form class="hkb" data-hkb novalidate>
+  <div class="hkb-grid">
+    <fieldset class="hkb-field"><legend class="hkb-legend"><span class="hkb-step">1</span> Choose your camper</legend>
+      <div class="hkb-options hkb-options--2"><label class="hkb-opt"><input type="radio" name="vehicle" value="jimny" required>
+      <span class="hkb-opt__title">Suzuki Jimny Camper</span><span class="hkb-opt__meta">Sleeps 2 · nimble 4WD</span>
+      <span class="hkb-opt__price">from ¥36,000</span></label><label class="hkb-opt"><input type="radio" name="vehicle" value="landcruiser" required>
+      <span class="hkb-opt__title">Land Cruiser 80 Camper</span><span class="hkb-opt__meta">Sleeps 4 · full kitchen build</span>
+      <span class="hkb-opt__price">from ¥56,000</span></label></div></fieldset>
+    <fieldset class="hkb-field"><legend class="hkb-legend"><span class="hkb-step">2</span> Trip length</legend>
+      <div class="hkb-options hkb-options--3"><label class="hkb-opt hkb-opt--sm"><input type="radio" name="duration" value="2d1n" required><span class="hkb-opt__title">2 Days / 1 Night</span></label><label class="hkb-opt hkb-opt--sm"><input type="radio" name="duration" value="3d2n" required><span class="hkb-opt__title">3 Days / 2 Nights</span></label><label class="hkb-opt hkb-opt--sm"><input type="radio" name="duration" value="4d3n" required><span class="hkb-opt__title">4 Days / 3 Nights</span></label></div></fieldset>
+    <div class="hkb-field hkb-row">
+      <label class="hkb-input"><span class="hkb-label"><span class="hkb-step">3</span> Pick-up date</span><input type="date" name="pickup_date" required></label>
+      <label class="hkb-input"><span class="hkb-label">Travelers</span><input type="number" name="travelers" min="1" max="6" value="2"></label></div>
+    <fieldset class="hkb-field"><legend class="hkb-legend"><span class="hkb-step">4</span> Add rental gear (optional)</legend>
+      <div class="hkb-addons"><label class="hkb-check"><input type="checkbox" name="addons[]" value="gear"><span class="hkb-check__label">Camping gear kit (tent + sleep system)</span><span class="hkb-check__price">+¥6,000</span></label><label class="hkb-check"><input type="checkbox" name="addons[]" value="cook"><span class="hkb-check__label">Cooking & cookware set</span><span class="hkb-check__price">+¥3,000</span></label><label class="hkb-check"><input type="checkbox" name="addons[]" value="furniture"><span class="hkb-check__label">Table & chairs set</span><span class="hkb-check__price">+¥2,500</span></label><label class="hkb-check"><input type="checkbox" name="addons[]" value="bedding"><span class="hkb-check__label">Extra bedding</span><span class="hkb-check__price">+¥2,000</span></label></div></fieldset>
+    <fieldset class="hkb-field"><legend class="hkb-legend"><span class="hkb-step">5</span> Your details</legend>
+      <div class="hkb-row"><label class="hkb-input"><span class="hkb-label">Name</span><input type="text" name="name" required></label>
+      <label class="hkb-input"><span class="hkb-label">Email</span><input type="email" name="email" required></label></div>
+      <div class="hkb-row"><label class="hkb-input"><span class="hkb-label">Phone / WhatsApp</span><input type="tel" name="phone"></label>
+      <label class="hkb-input"><span class="hkb-label">Anything we should know?</span><input type="text" name="message"></label></div></fieldset>
+  </div>
+  <aside class="hkb-summary" aria-live="polite">
+    <div class="hkb-summary__row"><span>Camper</span><strong data-hkb-out="vehicle">—</strong></div>
+    <div class="hkb-summary__row"><span>Trip</span><strong data-hkb-out="duration">—</strong></div>
+    <div class="hkb-summary__row"><span>Add-ons</span><strong data-hkb-out="addons">—</strong></div>
+    <div class="hkb-summary__total"><span>Estimated total</span><strong data-hkb-out="total">¥0</strong></div>
+    <button type="submit" class="hk-btn hk-btn--primary hk-btn--block hkb-submit">Request to book</button>
+    <p class="hkb-note">No payment now — we confirm availability within 24 hours.</p>
+    <div class="hkb-result" data-hkb-result hidden></div>
+  </aside>
+</form>
+  <div class="hk-included" style="margin-top:2.5rem">
+    <div><span class="hk-eyebrow">No surprises</span><h2>What's included in every rental</h2>
+      <p class="hk-lead">The estimate above is the all-in price — insurance and the essentials come as standard.</p></div>
+    <ul class="hk-checklist">
+    <li><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><span><strong>Insurance &amp; roadside assistance</strong> — Included on every booking, with 24/7 support.</span></li>
+<li><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><span><strong>Free cancellation</strong> — Cancel up to 14 days before pickup, no fee.</span></li>
+<li><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><span><strong>No hidden fees</strong> — Bedding, cooking set and onboard power come as standard.</span></li>
+<li><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><span><strong>Flexible availability</strong> — Often bookable on shorter notice than the bigger fleets.</span></li>
+<li><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg><span><strong>Tri-lingual support</strong> — Help in English, Japanese and Chinese, whenever you need it.</span></li>
+    </ul>
+  </div>
+  <h2 style="margin-top:2.5rem">Package reference</h2>
+  <div class="hk-grid hk-grid--3">
+  <article class="hk-card hk-fleet-card"><div class="hk-card__media"><img src="assets/images/fleet-jimny.svg" alt=""></div>
+    <div class="hk-card__body"><span class="hk-card__tag">2D1N</span><h3>Suzuki Jimny Camper</h3>
+    <div class="hk-card__foot"><span class="hk-card__price">¥36,000</span><a class="hk-card__link" href="#" onclick="document.querySelector('.hkb').scrollIntoView({behavior:'smooth'});return false;">Choose →</a></div></div></article>
+<article class="hk-card hk-fleet-card"><div class="hk-card__media"><img src="assets/images/fleet-jimny.svg" alt=""></div>
+    <div class="hk-card__body"><span class="hk-card__tag">3D2N</span><h3>Suzuki Jimny Camper</h3>
+    <div class="hk-card__foot"><span class="hk-card__price">¥54,000</span><a class="hk-card__link" href="#" onclick="document.querySelector('.hkb').scrollIntoView({behavior:'smooth'});return false;">Choose →</a></div></div></article>
+<article class="hk-card hk-fleet-card"><div class="hk-card__media"><img src="assets/images/fleet-jimny.svg" alt=""></div>
+    <div class="hk-card__body"><span class="hk-card__tag">4D3N</span><h3>Suzuki Jimny Camper</h3>
+    <div class="hk-card__foot"><span class="hk-card__price">¥72,000</span><a class="hk-card__link" href="#" onclick="document.querySelector('.hkb').scrollIntoView({behavior:'smooth'});return false;">Choose →</a></div></div></article>
+<article class="hk-card hk-fleet-card"><div class="hk-card__media"><img src="assets/images/fleet-landcruiser.svg" alt=""></div>
+    <div class="hk-card__body"><span class="hk-card__tag">2D1N</span><h3>Land Cruiser 80 Camper</h3>
+    <div class="hk-card__foot"><span class="hk-card__price">¥56,000</span><a class="hk-card__link" href="#" onclick="document.querySelector('.hkb').scrollIntoView({behavior:'smooth'});return false;">Choose →</a></div></div></article>
+<article class="hk-card hk-fleet-card"><div class="hk-card__media"><img src="assets/images/fleet-landcruiser.svg" alt=""></div>
+    <div class="hk-card__body"><span class="hk-card__tag">3D2N</span><h3>Land Cruiser 80 Camper</h3>
+    <div class="hk-card__foot"><span class="hk-card__price">¥84,000</span><a class="hk-card__link" href="#" onclick="document.querySelector('.hkb').scrollIntoView({behavior:'smooth'});return false;">Choose →</a></div></div></article>
+<article class="hk-card hk-fleet-card"><div class="hk-card__media"><img src="assets/images/fleet-landcruiser.svg" alt=""></div>
+    <div class="hk-card__body"><span class="hk-card__tag">4D3N</span><h3>Land Cruiser 80 Camper</h3>
+    <div class="hk-card__foot"><span class="hk-card__price">¥112,000</span><a class="hk-card__link" href="#" onclick="document.querySelector('.hkb').scrollIntoView({behavior:'smooth'});return false;">Choose →</a></div></div></article>
+  </div>
+</div></section>
+<script>window.HKB = { demo: true, config: {"currency":"¥","vehicles":{"jimny":"Suzuki Jimny Camper","landcruiser":"Land Cruiser 80 Camper"},"durations":{"2d1n":"2 Days / 1 Night","3d2n":"3 Days / 2 Nights","4d3n":"4 Days / 3 Nights"},"prices":{"jimny":{"2d1n":36000,"3d2n":54000,"4d3n":72000},"landcruiser":{"2d1n":56000,"3d2n":84000,"4d3n":112000}},"addons":{"gear":{"label":"Camping gear kit (tent + sleep system)","price":6000},"cook":{"label":"Cooking & cookware set","price":3000},"furniture":{"label":"Table & chairs set","price":2500},"bedding":{"label":"Extra bedding","price":2000}}} };</script>
+<script src="assets/booking.js"></script></main>
+<footer class="hk-footer"><div class="hk-container">
+  <div class="hk-footer__grid hk-footer__grid--wide">
+    <div class="hk-footer__brand">
+      <a class="hk-brand" href="index.html">Hakuki</a>
+      <p>Camping-car and outdoor-gear rentals for unforgettable road trips around Mt. Fuji and beyond.</p>
+      <form class="hk-newsletter" onsubmit="event.preventDefault();this.reset();alert('Thanks! (Connect this form to your email tool.)');">
+        <input type="email" placeholder="Your email for trip tips & deals" aria-label="Email" required>
+        <button type="submit" class="hk-btn hk-btn--primary">Join</button>
+      </form>
+      <p class="hk-footer__note">Occasional updates. No spam. Unsubscribe any time.</p>
+    </div>
+    <div><h4>Explore</h4><ul style="list-style:none;padding:0">
+      <li><a href="about.html">About</a></li><li><a href="campsites.html">Campsites</a></li>
+      <li><a href="road-trips.html">Road Trips</a></li><li><a href="faq.html">FAQ</a></li>
+      <li><a href="termsandconditions.html">Terms &amp; Conditions</a></li><li><a href="tokushoho.html">特定商取引法に基づく表記</a></li>
+    </ul></div>
+    <div><h4>Rentals</h4><ul style="list-style:none;padding:0">
+      <li><a href="book-online.html">Suzuki Jimny</a></li><li><a href="book-online.html">Land Cruiser 80</a></li>
+      <li><a href="gear.html">Gear Catalog</a></li><li><a href="book-online.html">Book Online</a></li>
+    </ul></div>
+    <div><h4>More from Hakuki</h4><ul style="list-style:none;padding:0">
+      <li><a href="pricing.html">Pricing</a></li><li><a href="guides.html">Guides & videos</a></li>
+      <li><a href="delivery.html">Delivery & pickup</a></li><li><a href="why-hakuki.html">Why Hakuki</a></li>
+      <li><a href="#" title="Coming soon">Gift cards (soon)</a></li><li><a href="#" title="Coming soon">Partners (soon)</a></li>
+    </ul></div>
+    <div><h4>Get in touch</h4>
+      <div class="hk-contact-line"><span>☼</span><span>1F Kojima Building, 2-6-8 Kojima, Taito-ku, Tokyo</span></div>
+      <div class="hk-contact-line"><span>✉</span><span>info@example.com</span></div>
+      <div class="hk-contact-line"><span>☎</span><span>+81 3-0000-0000</span></div>
+      <div class="hk-contact-line"><span>✉</span><span>WhatsApp: +00 000 000 000</span></div>
+    </div>
+  </div>
+  <div class="hk-footer__bottom"><span>© 2026 Hakuki. All rights reserved.</span><span>Built with the Hakuki Camper theme + Hakuki Booking.</span></div>
+</div></footer>
+<div class="hk-mobile-cta">
+  <a class="hk-btn hk-btn--ghost" href="mailto:info@example.com">Enquire</a>
+  <a class="hk-btn hk-btn--primary" href="book-online.html">Book Now</a>
+</div>
+<script src="assets/main.js"></script>
+</body></html>
